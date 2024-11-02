@@ -1,3 +1,3 @@
 Hello world!
 
-Follow [@onemtps](https://onemtps.network/twitter) on X.
+Follow [@onemnetwork](https://onem.network/x) on X.
